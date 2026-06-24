@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+demo_plan.md
+real_plan.md
+plan.md
+*.log
